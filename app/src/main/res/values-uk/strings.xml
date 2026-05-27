@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Адаптивні Нотатки</string>
+    <string name="back">Назад</string>
+    <string name="notes_list">Нотатки</string>
+    <string name="details">Відкрити деталі нотатки</string>
+</resources>
